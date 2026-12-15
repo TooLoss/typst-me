@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.2" baseProfile="tiny" viewBox="0 0 510.268 93.515">
+  <defs>
+    <linearGradient id="linear-gradient-1" x1="0.5" y1="59.702" x2="509.068" y2="59.702" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fb2508"/>
+      <stop offset="0.1276" stop-color="#fe9603"/>
+      <stop offset="0.265" stop-color="#fbcd02"/>
+      <stop offset="0.4275" stop-color="#4fb630"/>
+      <stop offset="0.5797" stop-color="#009cb7"/>
+      <stop offset="0.733" stop-color="#136ae6"/>
+      <stop offset="0.8701" stop-color="#5732c0"/>
+      <stop offset="1" stop-color="#512cb9"/>
+    </linearGradient>
+  </defs>
+  <title>Untitled-1</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <g>
+      <path d="M444.068 40.103 L444.068 29.901 L509.068 59.202 L444.068 89.504 L444.068 78.302 L0.5 78.302 L0.5 40.103 Z" fill="url(#linear-gradient-1)" stroke="#1a1a1a" stroke-miterlimit="10"/>
+      <text transform="matrix(1 0 0 1 477.349 89.7)" x="0" y="0" xml:space="preserve" font-family="Arial" font-size="18" fill="#1a1a1a"><tspan x="0" y="0">pH</tspan></text>
+      <g>
+        <path d="M13.432 39.103 L13.432 58.702" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-miterlimit="10"/>
+        <path d="M45.797 39.103 L45.797 58.702" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-miterlimit="10"/>
+        <path d="M78.161 39.103 L78.161 58.702" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-miterlimit="10"/>
+        <path d="M110.526 39.103 L110.526 58.702" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-miterlimit="10"/>
+        <path d="M142.89 39.103 L142.89 58.702" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-miterlimit="10"/>
+        <path d="M175.254 39.103 L175.254 58.702" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-miterlimit="10"/>
+        <path d="M207.619 39.103 L207.619 58.702" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-miterlimit="10"/>
+        <path d="M239.983 39.103 L239.983 58.702" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-miterlimit="10"/>
+        <path d="M272.348 39.103 L272.348 58.702" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-miterlimit="10"/>
+        <path d="M304.712 39.103 L304.712 58.702" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-miterlimit="10"/>
+        <path d="M337.076 39.103 L337.076 58.702" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-miterlimit="10"/>
+        <path d="M369.441 39.103 L369.441 58.702" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-miterlimit="10"/>
+        <path d="M401.805 39.103 L401.805 58.702" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-miterlimit="10"/>
+        <path d="M434.17 39.103 L434.17 58.702" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-miterlimit="10"/>
+      </g>
+      <text transform="matrix(1 0 0 1 0.621 59.702)" x="12.811" y="12" xml:space="preserve" font-family="&apos;Source Sans 3&apos;" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle"><tspan x="12.811" y="12">1</tspan></text>
+      <text transform="matrix(1 0 0 1 32.991 59.702)" x="12.811" y="12" xml:space="preserve" font-family="&apos;Source Sans 3&apos;" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle"><tspan x="12.811" y="12">2</tspan></text>
+      <text transform="matrix(1 0 0 1 65.192 59.702)" x="12.811" y="12" xml:space="preserve" font-family="&apos;Source Sans 3&apos;" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle"><tspan x="12.811" y="12">3</tspan></text>
+      <text transform="matrix(1 0 0 1 97.393 59.702)" x="12.811" y="12" xml:space="preserve" font-family="&apos;Source Sans 3&apos;" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle"><tspan x="12.811" y="12">4</tspan></text>
+      <text transform="matrix(1 0 0 1 129.594 59.702)" x="12.811" y="12" xml:space="preserve" font-family="&apos;Source Sans 3&apos;" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle"><tspan x="12.811" y="12">5</tspan></text>
+      <text transform="matrix(1 0 0 1 161.795 59.702)" x="12.811" y="12" xml:space="preserve" font-family="&apos;Source Sans 3&apos;" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle"><tspan x="12.811" y="12">6</tspan></text>
+      <text transform="matrix(1 0 0 1 193.996 59.702)" x="12.811" y="12" xml:space="preserve" font-family="&apos;Source Sans 3&apos;" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle"><tspan x="12.811" y="12">7</tspan></text>
+      <text transform="matrix(1 0 0 1 226.197 59.702)" x="12.811" y="12" xml:space="preserve" font-family="&apos;Source Sans 3&apos;" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle"><tspan x="12.811" y="12">8</tspan></text>
+      <text transform="matrix(1 0 0 1 258.398 59.702)" x="12.811" y="12" xml:space="preserve" font-family="&apos;Source Sans 3&apos;" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle"><tspan x="12.811" y="12">9</tspan></text>
+      <text transform="matrix(1 0 0 1 290.599 59.702)" x="12.811" y="12" xml:space="preserve" font-family="&apos;Source Sans 3&apos;" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle"><tspan x="12.811" y="12">10</tspan></text>
+      <text transform="matrix(1 0 0 1 322.8 59.702)" x="12.811" y="12" xml:space="preserve" font-family="&apos;Source Sans 3&apos;" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle"><tspan x="12.811" y="12">11</tspan></text>
+      <text transform="matrix(1 0 0 1 355.001 59.702)" x="12.811" y="12" xml:space="preserve" font-family="&apos;Source Sans 3&apos;" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle"><tspan x="12.811" y="12">12</tspan></text>
+      <text transform="matrix(1 0 0 1 387.202 59.702)" x="12.811" y="12" xml:space="preserve" font-family="&apos;Source Sans 3&apos;" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle"><tspan x="12.811" y="12">13</tspan></text>
+      <text transform="matrix(1 0 0 1 419.403 59.702)" x="12.811" y="12" xml:space="preserve" font-family="&apos;Source Sans 3&apos;" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle"><tspan x="12.811" y="12">14</tspan></text>
+      <g>
+        <g>
+          <path d="M62.943 16.622 L62.943 32.807 L60.843 32.807 L60.843 16.622 Z" fill="#1b1818"/>
+          <path d="M61.893 38.267 C61.333 34.907 59.933 32.107 57.693 29.867 L66.093 29.867 C63.853 32.107 62.453 34.907 61.893 38.267 Z" fill="#1b1818"/>
+        </g>
+      </g>
+      <g>
+        <g>
+          <path d="M192.544 16.622 L192.544 32.807 L190.444 32.807 L190.444 16.622 Z" fill="#1b1818"/>
+          <path d="M191.494 38.267 C190.934 34.907 189.534 32.107 187.294 29.867 L195.694 29.867 C193.454 32.107 192.054 34.907 191.494 38.267 Z" fill="#1b1818"/>
+        </g>
+      </g>
+      <g>
+        <g>
+          <path d="M249.512 16.622 L249.512 32.807 L247.412 32.807 L247.412 16.622 Z" fill="#1b1818"/>
+          <path d="M248.462 38.267 C247.902 34.907 246.502 32.107 244.262 29.867 L252.662 29.867 C250.422 32.107 249.022 34.907 248.462 38.267 Z" fill="#1b1818"/>
+        </g>
+      </g>
+      <g>
+        <g>
+          <path d="M370.509 18.765 L370.509 34.95 L368.409 34.95 L368.409 18.765 Z" fill="#1b1818"/>
+          <path d="M369.459 40.41 C368.899 37.05 367.499 34.25 365.259 32.01 L373.659 32.01 C371.419 34.25 370.019 37.05 369.459 40.41 Z" fill="#1b1818"/>
+        </g>
+      </g>
+      <text transform="matrix(1 0 0 1 29.247 10.863)" x="0" y="0" xml:space="preserve" font-family="Arial" font-size="12" fill="#1b1818"><tspan x="0" y="0">Vinaire Blanc</tspan></text>
+      <text transform="matrix(1 0 0 1 182.05 10.863)" x="0" y="0" xml:space="preserve" font-family="Arial" font-size="12" fill="#1b1818"><tspan x="0" y="0">Lait</tspan></text>
+      <text transform="matrix(1 0 0 1 227.949 10.863)" x="0" y="0" xml:space="preserve" font-family="Arial" font-size="12" fill="#1b1818"><tspan x="0" y="0">Nettoyant à vitres</tspan></text>
+      <text transform="matrix(1 0 0 1 331.131 10.863)" x="0" y="0" xml:space="preserve" font-family="Arial" font-size="12" fill="#1b1818"><tspan x="0" y="0">Eau de javel</tspan></text>
+    </g>
+  </g>
+</svg>
