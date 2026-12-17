@@ -2,7 +2,7 @@
 set -eu
 
 SCRIPT_DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
-REPO_ROOT=$(CDPATH= cd -- "$SCRIPT_DIR/.." && pwd)
+REPO_ROOT="$SCRIPT_DIR"
 TEMPLATES_DIR="$REPO_ROOT/templates"
 
 if [ -n "${XDG_DATA_HOME:-}" ]; then
