@@ -6,6 +6,9 @@
 #let exo-counter = counter("exercice")
 #let question-counter = counter("question")
 
+#let corrections-state = state("corrections", ())
+#let current-context = state("current-context", "")
+
 #let footer = {
   context [
     Page #counter(page).display() sur #counter(page).final().first()
@@ -211,6 +214,64 @@
   v(0.6cm)
 }
 
+#let correction(label: none, body) = {
+  context {
+    let ctx = if label != none {
+      label
+    } else {
+      let exo = exo-counter.get().first()
+      let q = question-counter.get().first()
+      let base = current-context.get()
+      if base == "exercice" {
+        "Exercice " + str(exo)
+      } else {
+        "Question " + str(q)
+      }
+    }
+
+    let page-num = counter(page).get().first()
+
+    // On ajoute l'entrée dans le tableau d'état
+    corrections-state.update(arr => {
+      arr.push((
+        titre: ctx,
+        page-sujet: page-num,
+        contenu: body,
+      ))
+      arr
+    })
+  }
+}
+
+#let afficher-corrections(titre: "CORRIGÉ DU SUJET") = {
+  pagebreak()
+  align(center)[
+    = #titre
+  ]
+  v(1cm)
+
+  context {
+    let list = corrections-state.final()
+    if list.len() == 0 [
+      _Aucune correction renseignée._
+    ] else {
+      for item in list {
+        block(
+          width: 100%,
+          breakable: false,
+          below: 1.2em,
+          inset: (left: 10pt),
+          stroke: (left: 2pt + luma(120)),
+        )[
+          *#item.titre* #h(1fr) #text(size: 10pt, fill: luma(100))[(Voir sujet p. #item.page-sujet)]
+          #v(4pt)
+          #item.contenu
+        ]
+      }
+    }
+  }
+}
+
 // Exercise block with optional title and points
 #let exercice(
   titre: none,
@@ -218,6 +279,7 @@
   body,
 ) = {
   exo-counter.step()
+  current-context.update("exercice")
   v(10pt)
   block(breakable: false)[
     #text(size: 13pt, weight: "bold")[
@@ -235,6 +297,7 @@
 
 #let question(points: none, body) = {
   question-counter.step()
+  current-context.update("question")
   v(8pt)
   block(breakable: false)[
     #text(weight: "bold")[
