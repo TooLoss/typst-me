@@ -37,15 +37,22 @@
 
 #show-partie(parties, 1)
 
-En 1839, les scientifiques Schleiden et Schwann énoncent la théorie cellulaire selon laquelle tous les êtres vivants sont constitués de cellules. Cependant, avec le perfectionnement des microscopes, on a découvert des micro-organismes de tailles et de structures très variées, parfois à l'origine de maladies infectieuses.
+En 1839, les scientifiques Schleiden et Schwann énoncent la théorie cellulaire
+selon laquelle tous les êtres vivants sont constitués de cellules. Cependant,
+avec le perfectionnement des microscopes, on a découvert des micro-organismes de
+tailles et de structures très variées, parfois à l'origine de maladies
+infectieuses.
 
-On cherche à comprendre ce qui unit tous les êtres vivants, puis à étudier la structure de deux micro-organismes et un moyen de s'en protéger.
+On cherche à comprendre ce qui unit tous les êtres vivants, puis à étudier la
+structure de deux micro-organismes et un moyen de s'en protéger.
 
 #v(1cm)
 
 *Document 1 : observation de différents êtres vivants au microscope optique*
 
-On réalise des observations microscopiques de différents tissus et micro-organismes à des grossissements adaptés (les échelles ne sont pas respectées).
+On réalise des observations microscopiques de différents tissus et
+micro-organismes à des grossissements adaptés (les échelles ne sont pas
+respectées).
 
 #figure(
   image("assets/cellules-comparaison.jpeg", width: 85%),
@@ -55,7 +62,18 @@ On réalise des observations microscopiques de différents tissus et micro-organ
 )
 
 #question(points: 2)[
+
   À l’aide du document 1, citer le point commun à tous les êtres vivants observés qui permet de valider la théorie cellulaire, puis indiquer les trois éléments de base présents dans chacune de ces structures.
+
+  #correction[
+    Tous les êtres vivants observés (végétaux, animaux, unicellulaires) sont
+    constitués de cellules. C'est ce qui valide la théorie cellulaire et montre
+    l'unité du vivant.
+
+    Chaque cellule possède une membrane plasmique (qui délimite la cellule), un
+    cytoplasme (le liquide interne) et un noyau (contenant l'information
+    génétique).
+  ]
 ]
 
 #v(1cm)
@@ -92,6 +110,18 @@ Les angines peuvent être causées par deux types de micro-organismes pathogène
   D : Les virus ont besoin de parasiter une cellule vivante pour se multiplier.
 
   E : Les bactéries et les virus possèdent tous les deux un noyau.
+
+  #correction[
+    B : Les bactéries possèdent un cytoplasme mais pas de noyau.
+
+    D : Les virus ont besoin de parasiter une cellule vivante pour se multiplier.
+
+    A est fausse car les virus sont 10 fois plus petits.
+
+    C est fausse car le virus a besoin d'une cellule hôte.
+
+    E est fausse car ni les bactéries ni les virus ne possèdent de noyau.
+  ]
 ]
 
 #v(1cm)
@@ -124,6 +154,14 @@ Un élève cultive en laboratoire des bactéries (*E. coli*) et des virus dans d
     [B. Absence d’auréole claire (boîte 2)], [2. L'antibiotique a empêché le développement des bactéries],
     [C. Température de 37 °C], [3. Condition permettant le développement des micro-organismes humains],
   )
+  
+  #correction[
+    A - 2
+
+    B - 1
+
+    C - 3
+  ]
 ]
 
 #v(1cm)
@@ -132,6 +170,24 @@ Un élève cultive en laboratoire des bactéries (*E. coli*) et des virus dans d
   En utilisant les documents 2 et 3, expliquer pourquoi le médecin prescrit un antibiotique en cas d’angine bactérienne mais ne doit pas en prescrire en cas d’angine virale. Vous préciserez également un geste d’hygiène simple (ou une méthode préventive) permettant d'éviter la transmission de ces micro-organismes.
 
   _La qualité de la rédaction est prise en compte et valorisée dans cette question. Un minimum de 3 lignes est attendu._
+
+  #correction[
+    Exemple de réponse :
+
+    D’après le document 3, dans la boîte 1 contenant des bactéries, on observe une
+    auréole claire autour de la pastille d’antibiotique : cela montre que
+    l'antibiotique est efficace et détruit les bactéries. À l’inverse, dans la
+    boîte 2 contenant des virus, il n’y a aucune auréole claire : l'antibiotique
+    est donc totalement inefficace contre les virus. De plus, le document 2
+    indique que les virus se multiplient à l'intérieur des cellules hôtes, ce
+    qui les rend inaccessibles aux antibiotiques. C’est pourquoi le médecin
+    prescrit des antibiotiques uniquement en cas d’angine bactérienne, et jamais
+    en cas d’angine virale.
+
+    Pour éviter la transmission de ces micro-organismes, on peut se laver
+    régulièrement les mains au savon (ou porter un masque, tousser dans son
+    coude, utiliser des mouchoirs à usage unique).
+  ]
 ]
 
 #show-partie(parties, 2)
@@ -163,6 +219,19 @@ plus en plus fréquentes. On cherche à en comprendre les causes.
 #question(points: 2)[
   À l’aide de l’introduction et du document 1, indiquer si l’épisode du 21
   septembre 2025 relève de la météo ou du climat. Justifier la réponse.
+
+  #correction[
+    D'après l'introduction, les inondations ont eu lieu un jour précis, le 21
+    septembre 2025, et en quelques heures seulement.
+
+    D'après le document 1, la météo décrit le temps qu'il fait sur une courte
+    durée (un jour, quelques jours). Le climat est une moyenne calculée sur
+    plusieurs dizaines d'années.
+
+    L'épisode étudié dure quelques heures : c'est une durée très courte.
+
+    L'épisode du 21 septembre 2025 relève de la météo.
+  ]
 ]
 
 #v(1cm)
@@ -242,6 +311,14 @@ béchers, ce qui correspond aux résultats des deux montages.
     [B. l’eau douce récupérée dans le bécher], [2. l’air froid],
     [C. les glaçons], [3. la mer],
   )
+
+  #correction[
+    A - 3
+
+    B - 1
+
+    C - 2
+  ]
 ]
 
 #question(points: 2)[
@@ -259,6 +336,17 @@ béchers, ce qui correspond aux résultats des deux montages.
   D : L’hypothèse « plus la mer est chaude, plus il y a d’évaporation » est correcte.
 
   E : L’hypothèse « plus la mer est chaude, plus il y a d’évaporation » est fausse.
+
+  #correction[
+    Dans le montage n°1 (eau à 15 °C), le niveau d'eau du bécher reste sous la
+    graduation 50 mL. Dans le montage n°2 (eau à 45 °C), le niveau est plus
+    haut, vers la graduation 50 mL. Donc V1 est inférieur à V2 : proposition B.
+
+    L'eau du bécher vient de l'évaporation de l'eau salée. L'eau la plus chaude a
+    donné le plus d'eau évaporée : l'hypothèse est correcte, proposition D.
+
+    Propositions B et D sont vraies.
+  ]
 ]
 
 #v(1cm)
@@ -277,4 +365,29 @@ contenir de la vapeur d’eau).
 
   _La qualité de la rédaction est prise en compte et valorisée dans cette
   question. Un minimum de 3 lignes est attendu._
+
+  #correction[
+    D'après le document 3, le réchauffement climatique fait augmenter la température
+    de l'eau de mer et celle de l'air.
+
+    Or le document 2B montre que plus l'eau est chaude, plus elle s'évapore : on
+    recueille plus d'eau avec l'eau à 45 °C qu'avec l'eau à 15 °C. Une mer
+    Méditerranée plus chaude libère donc plus de vapeur d'eau.
+
+    De plus, d'après le document 3, un air plus chaud peut contenir une plus
+    grande masse de vapeur d'eau. L'air chaud qui remonte de la mer est donc
+    plus chargé en eau (document 2A, étapes 1 et 2).
+
+    Au niveau des reliefs, cette vapeur d'eau se condense en nuages au contact
+    de l'air froid (document 2A, étape 3). Comme il y a plus de vapeur d'eau,
+    les pluies sont plus importantes.
+
+    Les cours d'eau montent alors plus haut et plus vite (étape 4).
+
+    Ainsi, le réchauffement climatique augmente l'évaporation de la mer et l'eau
+    contenue dans l'air : les pluies des épisodes méditerranéens sont plus
+    fortes, ce qui favorise les inondations.
+  ]
 ]
+
+#afficher-corrections()

@@ -52,12 +52,20 @@
 
 #question()[
   Calculer $x = 2/3 + 3/4$
+
+  #correction[
+    $17 / 12$
+  ]
 ]
 
 #question()[
   Une boîte opaque contient 3 boules rouges et 5 boules vertes identiques et
   indiscernables au toucher. On pioche une boule au hasard. \
   Quelle est la probabilité qu’elle soit rouge ?
+
+  #correction[
+    $3 / 8$ ou $0,375$
+  ]
 ]
 
 #question()[
@@ -98,14 +106,26 @@
   #align(center)[
     $cos(hat(L K J)) = ...$
   ]
+
+  #correction[
+    $cos(hat(L K J)) = "LK"/"KJ"$
+  ]
 ]
 
 #question()[
   Recopier sur la copie la forme factorisée de l’expression $5x + 5$.
+
+  #correction[
+    $5(x+1)$
+  ]
 ]
 
 #question()[
   La distance entre la Terre et Mars est environ égale à 311 200 000 kilomètres. Donner la notation scientifique de 311 200 000. 
+
+  #correction[
+    $3,112 times 10^8$
+  ]
 ]
 
 #question()[
@@ -136,12 +156,22 @@
   ]
 
   Trouver la valeur de $x$
+
+  #correction[
+    Il faut utiliser le théorème de Pythagore.
+    
+    $x = 4$
+  ]
 ]
 
 #question()[
   Voici une série de nombres : 8 ; 19 ; 12 ; 3 ; 12 ; 25 ; 3 ; 11 ; 1 .
 
   Déterminer la médiane de cette série.
+
+  #correction[
+    La médiane est 11.
+  ]
 ]
 
 #question()[
@@ -178,6 +208,12 @@
     + Quelle est l’abscisse du point A ?
     + Quelle est la longueure AB ?
   ]
+
+  #correction[
+    a. L'abscisse du point $"A"$ est $-4$.
+
+    b. La longueur $"AB"$ est $sqrt(13)$ (environ $3,6$).
+  ]
 ]
 
 #question()[
@@ -186,6 +222,12 @@
   #sous-questions()[
     + Recopier sur la copie le calcul permettant de trouver le prix final de l’article.
     + Le prix augmente ensuite de 10%, quelle est le nouveau prix ?
+  ]
+
+  #correction[
+    a. $100 times 0,9$ ou $100 times (1 - 10/100)$
+
+    b. Le nouveau prix est $99"€"$ (car $90 times 1,1 = 99$).
   ]
 ]
 
@@ -246,6 +288,16 @@
     + En utilisant la question précédente, démontrer que les droites (BC) et (DE) sont parallèles.
     + En déduire que la droite (DB) est perpendiculaire à la droite (DE).
     + Calculer l’aire du triangle ADE arrondie à l’unité.
+  ]
+
+  #correction[
+    1. Dans le triangle ABC rectangle en B, $cos(hat(B A C)) = "AB"/"AC" => "AB" = 8 times cos(60 degree) = 4 "cm"$.
+
+    2. $"AB"/"AD" = 4/(9,6) = 5/12$ et $"AC"/"AE" = 8/(19,2) = 5/12$. Les points B, A, D et C, A, E sont alignés dans le même ordre, donc d'après la réciproque du théorème de Thalès, $("BC") parallel ("DE")$.
+
+    3. Puisque $("BC") parallel ("DE")$ et $("DB") perp ("BC")$, alors $("DB") perp ("DE")$.
+
+    4. D'après Pythagore dans ADE rectangle en D, $"DE"^2 = 19,2^2 - 9,6^2 = 276,48 => "DE" = sqrt("276,48") approx 16,63 "cm"$. L'aire est $("AD" times "DE")/2 = (9,6 times sqrt("276,48"))/2 approx 80 "cm"^2$.
   ]
 ]
 
@@ -422,6 +474,16 @@
           d’apparition de chacune des instructions dans le programme de Sofia.
       ]
     ]
+
+    #correction[
+      1. Les points D, E et y sont alignés, donc $hat(D E y) = 180 degree$. Ainsi $hat(F E y) = 180 degree - 108 degree = 72 degree$.
+
+      2. a. `répéter (5) fois` et `tourner @turnRight de (72) degrés`.
+
+      2. b. Camille : Copie d'écran 3 (Translation) ; Lou : Copie d'écran 1 (Rotation) ; Zoé : Copie d'écran 2 (Symétrie centrale).
+
+      2. c. 1re : `quand @greenFlag est cliqué` ; 2e : `effacer tout` ; 3e : `aller à x: (0) y: (0)` ; 4e : `s'orienter à (90)` ; 5e : `mettre [longueur v] à (60)` ; 6e : `pentagone` ; 7e : `mettre [longueur v] à ((longueur) * (1.5))` ; 8e : `pentagone`.
+    ]
 ]
 
 #pagebreak()
@@ -438,6 +500,20 @@
       que les solutions de l’équation $x^2 - 4 = 0$. A-t-elle raison ? Justifier.
     + Factoriser l'expression $x^2 - 4$, puis en déduire les solutions de l'équation $f(x) = g(x)$.
     + Factoriser l'expression $g(x)^2 - 16$.
+  ]
+
+  #correction[
+    1. $f(-4) = (-4 - 1)(-4 + 3) = (-5) times (-1) = 5$.
+
+    2. $2x + 1 = 2 => 2x = 1 => x = 1/2 = 0,5$.
+
+    3. $f(x) = x^2 + 2x - 3$, donc $f(x) times g(x) = (x^2 + 2x - 3)(2x + 1) = 2x^3 + 5x^2 - 4x - 3$.
+
+    4. Oui, Lola a raison car $f(x) = g(x) <=> x^2 + 2x - 3 = 2x + 1 <=> x^2 - 4 = 0$.
+
+    5. $x^2 - 4 = (x - 2)(x + 2)$. Les solutions de $f(x) = g(x)$ sont $-2$ et $2$.
+
+    6. $g(x)^2 - 16 = (2x + 1)^2 - 4^2 = (2x - 3)(2x + 5)$.
   ]
 ]
 
@@ -545,3 +621,5 @@
     [],
   )
 ]
+
+#afficher-corrections()

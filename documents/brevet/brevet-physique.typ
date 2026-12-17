@@ -174,15 +174,33 @@ $ 2 "Fe" + 2 "H"_2"O" + "O"_2 -> 2 "Fe(OH)"_2 $
 #question(points: 1)[
   Donner la définition d’une molécule, puis citer un exemple de molécule choisi
   dans le document précédent.
+
+  #correction[
+    Une molécule est électriquement neutre et est constituée de plusieurs atomes.
+    Exemples : $"H"_2"O"$ ou $"O"_2$.
+  ]
 ]
 
 #question(points: 1)[
   Nommer les réactifs nécessaires à la formation de l’hydroxyde de fer $"Fe"( "O""H" )_2$
+
+  #correction[
+    Les réactifs nécessaires à la formation de l’hydroxyde de fer sont le fer, l’eau
+    et le dioxygène.
+  ]
 ]
 
 #question(points: 1.5)[
   Expliquer en quoi l’équation ci-dessus permet de rendre compte de l’absence de
   formation de rouille dans le tube D.
+
+  #correction[
+    On observe que le tube D contient le clou en fer, de l’eau, mais pas de
+    dioxygène et la rouille ne s’y forme pas. Or l’équation de la réaction
+    indique que la formation de la rouille nécessite du dioxygène et qu’elle ne
+    peut donc pas se produire sans dioxygène. L’équation de la réaction rend
+    bien compte de l’absence de formation de rouille dans le tube D.
+  ]
 ]
 
 #block(breakable: false)[
@@ -190,7 +208,7 @@ $ 2 "Fe" + 2 "H"_2"O" + "O"_2 -> 2 "Fe(OH)"_2 $
   et C, une méthode possible consiste à plonger les clous dans un liquide acide
   pendant plusieurs heures. Le procédé est d’autant plus efficace que la
   concentration des ions $"H+"$ dans le liquide est importante. Le diagramme
-  ci-après donne une indication du pH de plusieurs liquides que l’on trouve
+  ci-après donne une indication du $"pH"$ de plusieurs liquides que l’on trouve
   habituellement dans une maison.
 ]
 
@@ -204,6 +222,21 @@ $ 2 "Fe" + 2 "H"_2"O" + "O"_2 -> 2 "Fe(OH)"_2 $
   Parmi les liquides domestiques figurant sur le diagramme ci-dessus, choisir, en
   justifiant votre réponse, celui qui est le plus efficace pour dissoudre le
   dépôt de rouille.
+
+  #correction[
+    Le liquide le plus efficace pour dissoudre le dépôt de rouille doit être un
+    liquide acide. Or le caractère acide d’une solution est caractérisé par un
+    $"pH" < 7$. Dans le diagramme, deux liquides sont acides : le lait $"pH" =
+    6,5$ et le vinaigre blanc $"pH" = 2,5$.
+
+    Plus le $"pH"$ d’une solution est faible, plus la concentration en ions $"H+"$
+    est importante. Le liquide le plus acide sera donc le plus efficace pour
+    dissoudre la rouille. Comme $2,5 < 6,5$, le vinaigre blanc est plus acide que
+    le lait.
+
+    Donc le liquide le plus efficace pour dissoudre le dépôt de rouille est le
+    vinaigre blanc.
+  ]
 ]
 
 #v(1.5cm)
@@ -277,6 +310,35 @@ ci-après.
 #question(points: 1.5)[
   Réaliser le schéma d’un circuit électrique permettant de mesurer l’intensité du
   courant électrique qui traverse la DEL lorsque celle-ci est allumée.
+
+  #correction[
+    #align(center)[
+      #comp({
+        import zap: *
+        import cetz.draw: circle, line
+
+        // Branche de gauche : générateur (vsource d'origine)
+        vsource("g1", (0, 0), (0, 2.5))
+
+        // Branche du haut : interrupteur fermé (avec les deux bornes)
+        wire((0, 2.5), (1.0, 2.5))
+        circle((1.0, 2.5), radius: 0.08, fill: black)
+        line((1.0, 2.5), (1.9, 2.5), stroke: 1.1pt)
+        circle((1.9, 2.5), radius: 0.08, fill: black)
+
+        // DEL
+        wire((1.9, 2.5), (3.0, 2.5))
+        led("d1", (3.0, 2.5), (4.6, 2.5))
+        wire((4.6, 2.5), (5.6, 2.5))
+
+        // Branche de droite : ampèremètre
+        ammeter("a1", (5.6, 2.5), (5.6, 0))
+
+        // Branche du bas : fil de retour
+        wire((5.6, 0), (0, 0))
+      })
+    ]
+  ]
 ]
 
 #v(1cm)
@@ -299,6 +361,15 @@ et absorbe une puissance électrique de 6 W lorsqu’elle est allumée.
   _On rappelle qu’un kilowattheure (kWh) correspond à l’énergie électrique
   consommée par un système de puissance électrique d’un kilowatt (kW) pendant une
   heure._
+
+  #correction[
+    E = énergie consommée par les DEL
+    pendant un an
+
+    $E = 20 000 times 6 times 0,60 times 365 times 4 / (1 000 times 12)$
+
+    $E = 8 800 "kWh"$
+  ]
 ]
 
 #v(1cm)
@@ -311,6 +382,13 @@ Chaque année, l’énergie produite par l’ensemble des deux éoliennes est pr
   À partir des résultats précédents, déterminer, en justifiant votre réponse, si
   les éoliennes permettent d’alimenter le dispositif de scintillement en toute
   autonomie.
+
+  #correction[
+    $8 800 "kWh" < 10 000 "kWh"$, donc les 2
+    éoliennes produisent assez d’énergie à
+    l’année pour faire fonctionner le système
+    de scintillement.
+  ]
 ]
 
 #show-partie(parties, 2)
@@ -327,16 +405,34 @@ transforment en ions zinc de formule $"Zn"^(2+)$.
   Indiquer ce que représente le numéro atomique $Z = 30$ pour l'atome de zinc.
   En déduire, en justifiant, le nombre d'électrons contenus dans un atome de
   zinc.
+
+  #correction[
+    Le numéro atomique $Z = 30$ représente le nombre de protons (charges positives)
+    contenus dans le noyau de l'atome de zinc.
+
+    Un atome étant électriquement neutre, il contient autant d'électrons (charges
+    négatives) que de protons. L'atome de zinc possède donc 30 électrons.
+  ]
 ]
 
 #question(points: 1)[
   À partir de la formule $"Zn"^(2+)$, expliquer comment un atome de zinc se
   transforme en ion zinc en précisant s'il a gagné ou perdu des électrons et en
   quel nombre.
+
+  #correction[
+    La formule de l'ion zinc est $"Zn"^(2+)$, ce qui signifie qu'il porte 2
+    charges positives en excès. Pour devenir positif, un atome doit perdre des
+    charges négatives : l'atome de zinc a donc perdu 2 électrons.
+  ]
 ]
 
 #question(points: 1)[
   Déterminer le nombre d'électrons que possède alors l'ion zinc $"Zn"^(2+)$.
+
+  #correction[
+    L'ion zinc $"Zn"^(2+)$ possède donc $30 - 2 = 28$ électrons.
+  ]
 ]
 
 #v(1cm)
@@ -348,18 +444,38 @@ du jus de citron pur et relèvent une valeur de *2,4*.
 #question(points: 1)[
   Indiquer si le jus de citron est une solution acide, neutre ou basique.
   Justifier la réponse.
+
+  #correction[
+    Le jus de citron a un $"pH"$ de $2,4$. Comme cette valeur est inférieure à $7$
+    ($2,4 < 7$), il s'agit d'une solution acide.
+  ]
 ]
 
 #question(points: 1)[
   Nommer l'ion majoritairement responsable de l'acidité d'une solution aqueuse
   et donner sa formule chimique.
+
+  #correction[
+    L'ion majoritairement responsable de l'acidité d'une solution aqueuse est l'ion
+    hydrogène, de formule chimique $"H"^+$.
+  ]
 ]
 
 #question(points: 1)[
   Les élèves diluent ce jus de citron en y ajoutant une grande quantité d'eau
-  distillée ($"pH" = 7$). Préciser comment évolue la valeur du pH de la solution
+  distillée ($"pH" = 7$). Préciser comment évolue la valeur du $"pH"$ de la solution
   (augmente, diminue ou reste constante) et indiquer si cette valeur peut
   dépasser 7. Justifier la réponse.
+
+  #correction[
+    Lorsqu'on dilue une solution acide avec de l'eau distillée ($"pH" = 7$), la
+    solution devient moins acide : la valeur de son $"pH"$ augmente (elle se
+    rapproche de 7).
+
+    Non, elle ne peut pas dépasser $7$, car la solution est diluée avec de l'eau
+    neutre : elle reste donc acide et son $"pH"$ ne peut que se rapprocher de $7$ sans
+    jamais le franchir.
+  ]
 ]
 
 #v(1cm)
@@ -401,6 +517,38 @@ plusieurs heures.
       )
     ]
   ]
+
+  #correction[
+    #align(center)[
+      #block(inset: (y: 0.5em))[
+        #set text(size: 0.95em)
+        #grid(
+          columns: (auto, auto, auto, auto, auto),
+          align: horizon + center,
+          column-gutter: 0.6em,
+          box(stroke: 1pt, radius: 4pt, inset: 8pt)[
+            *Pile citron* \
+            #v(0.2em)
+            #text(size: 0.85em)[(énergie *électrique*)]
+          ],
+          $arrow.long$,
+          box(stroke: 1pt, radius: 4pt, inset: 8pt, fill: luma(245))[
+            *LED* \
+            #v(0.2em)
+            #text(size: 0.85em)[_(convertisseur)_]
+          ],
+          $arrow.long$,
+          box(stroke: (left: 1pt + luma(180)), inset: (left: 8pt, y: 4pt))[
+            #align(left)[
+              énergie *lumineuse* *(utile)* \
+              #v(0.4em)
+              énergie *thermique* *(perdue)*
+            ]
+          ]
+        )
+      ]
+    ]
+  ]
 ]
 
 #question(points: 2)[
@@ -411,4 +559,16 @@ plusieurs heures.
   par la LED pendant ces 2 heures.
 
   _Rappel : $E = P times t$._
+
+  #correction[
+    On utilise la relation $E = P times t$ avec :
+
+    $P = 0,01"W"$
+
+    $t = 2 "h"$
+
+    $ E = 0,01 times 2 = 0,02 "Wh" $
+  ]
 ]
+
+#afficher-corrections()
