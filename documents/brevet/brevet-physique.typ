@@ -7,14 +7,14 @@
 #let parties = (
   (
     partie: 1,
-    titre: "Physique-Chimie",
+    titre: "Eau air et tour Eiffel",
     temps: 30,
     calculette: true,
     points: 10,
   ),
   (
     partie: 2,
-    titre: "SCIENCES DE LA VIE ET DE LA TERRE",
+    titre: "Pile artisanale",
     temps: 30,
     calculette: true,
     points: 10,
@@ -22,12 +22,12 @@
 )
 
 #cover(
-  matiere: "SCIENCES",
+  matiere: "PHYSIQUE-CHIMIE",
   serie: "Série générale",
   coeff: 2,
   parties: parties,
   remarques: [
-    *Les 2 disciplines sont traitées sur la même copie.*
+    Lors de l’épreuve du brevet, les disciplines évaluées sont les SVT et la physique-chimie.
 
     Les essais et les démarches engagés, même non aboutis sont pris en compte.
 
@@ -303,7 +303,8 @@ et absorbe une puissance électrique de 6 W lorsqu’elle est allumée.
 
 #v(1cm)
 
-Chaque année, l’énergie produite par l’ensemble des deux éoliennes est proche de 10 000 kWh.
+Chaque année, l’énergie produite par l’ensemble des deux éoliennes est proche de
+10 000 kWh.
 
 
 #question(points: 1)[
@@ -314,145 +315,100 @@ Chaque année, l’énergie produite par l’ensemble des deux éoliennes est pr
 
 #show-partie(parties, 2)
 
-#figure(
-  image("assets/inondation.png", width: 70%),
-  caption: [
-    2025, septembre 22, La Provence du 22/09/25
-  ],
-)
+Dans le cadre d'un projet scientifique, des élèves réalisent une pile artisanale
+à l'aide d'un citron, d'une lame de zinc et d'une lame de cuivre afin
+d'alimenter une diode électroluminescente (DEL / LED).
 
-Le dimanche 21 septembre 2025, plusieurs villes du sud de la France
-métropolitaine ont connu en quelques heures d’importantes inondations.
+La lame de zinc est constituée d'atomes de zinc de symbole $"Zn"$ et de numéro
+atomique $Z = 30$. Lors du fonctionnement de la pile, des atomes de zinc se
+transforment en ions zinc de formule $"Zn"^(2+)$.
 
-Ainsi dans le centre-ville de Cassis (ville proche de Marseille) plus d'un mètre
-d’eau douce a dévalé les rues.
+#question(points: 1)[
+  Indiquer ce que représente le numéro atomique $Z = 30$ pour l'atome de zinc.
+  En déduire, en justifiant, le nombre d'électrons contenus dans un atome de
+  zinc.
+]
 
-Ces inondations sont dues à des pluies de plus en plus importantes chaque automne et sont de
-plus en plus fréquentes. On cherche à en comprendre les causes.
+#question(points: 1)[
+  À partir de la formule $"Zn"^(2+)$, expliquer comment un atome de zinc se
+  transforme en ion zinc en précisant s'il a gagné ou perdu des électrons et en
+  quel nombre.
+]
 
-#v(1cm)
-
-*Document 1 : infographie présentant la différence entre météo et climat*
-
-#figure(
-  image("assets/doc1.png", width: 70%),
-)
-
-#question(points: 2)[
-  À l’aide de l’introduction et du document 1, indiquer si l’épisode du 21
-  septembre 2025 relève de la météo ou du climat. Justifier la réponse.
+#question(points: 1)[
+  Déterminer le nombre d'électrons que possède alors l'ion zinc $"Zn"^(2+)$.
 ]
 
 #v(1cm)
 
-*Document 2A : déroulement d’un épisode méditerranéen*
+Le jus de citron contenu dans le fruit joue le rôle d'électrolyte (solution
+conductrice permettant le fonctionnement de la pile). Les élèves mesurent le pH
+du jus de citron pur et relèvent une valeur de *2,4*.
 
-Les épisodes méditerranéens se produisent surtout entre septembre et novembre,
-au moment où la mer Méditerranée est encore assez chaude après l’été.
-
-#figure(
-  image("assets/cycle-eau.png", width: 70%),
-)
-
-*Etape ① :* évaporation de l’eau provenant de la mer. \
-*Etape ➁ :* l’air chaud se charge de vapeur d’eau et remonte. \
-*Etape ➂ :* au niveau des reliefs la masse d’air chaud et humide se condense en
-nuages au contact de l’air froid. Les nuages bloqués par les reliefs entraînent
-des pluies violentes. \
-*Étape ➃ :* le niveau des cours
-d’eau monte brutalement.
-
-#v(1cm)
-
-*Document 2B : modélisation de l’épisode méditerranéen*
-
-Les élèves cherchent à vérifier l’hypothèse : « plus la mer est chaude, plus il
-y a d’évaporation ». Ils reproduisent un épisode méditerranéen en utilisant le
-modèle suivant.
-
-*Principe de la modélisation :* l’eau évaporée du cristallisoir se condense en
-gouttelettes au contact du film plastique froid. Les gouttelettes glissent le
-long du film et tombent dans le bécher. L’eau ne peut pas traverser le film
-plastique.
-
-#figure(
-  image("assets/svt-exp.png", width: 90%),
-)
-
-Les élèves réalisent une expérience dans laquelle ils font varier la température
-de l’eau salée entre 15°C et 45°C (température maintenue à l’aide d’une plaque
-chauffante).
-
-Les glaçons sont renouvelés régulièrement pour maintenir le film plastique
-froid.
-
-A la fin de l’expérience, ils regardent les volumes d’eau recueillis dans les
-béchers, ce qui correspond aux résultats des deux montages.
-
-#v(1cm)
-
-#block(breakable: false)[
-  #table(
-    columns: (1fr, 3fr),
-    align: (center + horizon, center),
-    stroke: 0.6pt + luma(80),
-
-    [Montage], [Résultats (en mL)],
-    [Montage 1], image("assets/table-1.png"),
-    [Montage 2], image("assets/table-2.png"),
-  )
+#question(points: 1)[
+  Indiquer si le jus de citron est une solution acide, neutre ou basique.
+  Justifier la réponse.
 ]
 
+#question(points: 1)[
+  Nommer l'ion majoritairement responsable de l'acidité d'une solution aqueuse
+  et donner sa formule chimique.
+]
+
+#question(points: 1)[
+  Les élèves diluent ce jus de citron en y ajoutant une grande quantité d'eau
+  distillée ($"pH" = 7$). Préciser comment évolue la valeur du pH de la solution
+  (augmente, diminue ou reste constante) et indiquer si cette valeur peut
+  dépasser 7. Justifier la réponse.
+]
+
+#v(1cm)
+
+Une fois la pile citron branchée, la LED s'allume et éclaire faiblement pendant
+plusieurs heures.
+
 #question(points: 2)[
-  Associer les différentes parties du modèle (document 2B) à la réalité (document
-  2A) en recopiant sur votre copie chaque lettre et le chiffre qui lui
-  correspond.
+  Recopier et compléter la chaîne énergétique ci-dessous en choisissant parmi
+  les formes d'énergie suivantes : _électrique, chimique, lumineuse, thermique,
+  cinétique_.
 
-  #v(0.5cm)
-
-  #table(
-    columns: (auto, auto),
-    gutter: 1em,
-    align: (left, left),
-    stroke: none,
-
-    [A. l’eau salée contenue dans le cristallisoir], [1. la pluie tombée au sol],
-    [B. l’eau douce récupérée dans le bécher], [2. l’air froid],
-    [C. les glaçons], [3. la mer],
-  )
+  #align(center)[
+    #block(inset: (y: 0.5em))[
+      #set text(size: 0.95em)
+      #grid(
+        columns: (auto, auto, auto, auto, auto),
+        align: horizon + center,
+        column-gutter: 0.6em,
+        box(stroke: 1pt, radius: 4pt, inset: 8pt)[
+          *Pile citron* \
+          #v(0.2em)
+          #text(size: 0.85em)[(énergie #box(width: 2.2cm, stroke: (bottom: 0.5pt + black))[])]
+        ],
+        $arrow.long$,
+        box(stroke: 1pt, radius: 4pt, inset: 8pt, fill: luma(245))[
+          *LED* \
+          #v(0.2em)
+          #text(size: 0.85em)[_(convertisseur)_]
+        ],
+        $arrow.long$,
+        box(stroke: (left: 1pt + luma(180)), inset: (left: 8pt, y: 4pt))[
+          #align(left)[
+            énergie #box(width: 2.2cm, stroke: (bottom: 0.5pt + black))[] *(utile)* \
+            #v(0.4em)
+            énergie #box(width: 2.2cm, stroke: (bottom: 0.5pt + black))[] *(perdue)*
+          ]
+        ]
+      )
+    ]
+  ]
 ]
 
 #question(points: 2)[
-  En utilisant les résultats du document 2B, recopier les lettres des deux
-  propositions exactes sur votre copie.
+  La pile citron fournit une puissance électrique moyenne $P = 0,01 "W"$ pendant
+  une durée $t = 2 "h"$.
 
-  #v(0.5cm)
+  Calculer l'énergie électrique $E$, exprimée en wattheures ($"Wh"$), consommée
+  par la LED pendant ces 2 heures.
 
-  A : Le volume d’eau V1 du bécher est égal au volume d’eau V2 du bécher.
-  
-  B : Le volume d’eau V1 du bécher est inférieur au volume d’eau V2 du bécher.
-
-  C : Le volume d’eau V1 du bécher est supérieur au volume d’eau V2 du bécher.
-
-  D : L’hypothèse « plus la mer est chaude, plus il y a d’évaporation » est correcte.
-
-  E : L’hypothèse « plus la mer est chaude, plus il y a d’évaporation » est fausse.
-]
-
-#v(1cm)
-
-*Document 3 : quelques effets du réchauffement climatique sur la mer et l’air*
-
-Le réchauffement climatique entraîne une augmentation des températures de l’eau
-de mer et de l’air. Par ailleurs, plus la température de l’air augmente, plus la
-masse de vapeur d’eau contenue dans cet air augmente aussi (plus l’air peut
-contenir de la vapeur d’eau).
-
-#question(points: 4)[
-  En utilisant les documents 2A, 2B et 3, montrer que le réchauffement climatique
-  peut augmenter l’importance des pluies des épisodes méditerranéens et
-  favoriser la survenue des inondations.
-
-  _La qualité de la rédaction est prise en compte et valorisée dans cette
-  question. Un minimum de 3 lignes est attendu._
+  _Rappel : $E = P times t$._
 ]
