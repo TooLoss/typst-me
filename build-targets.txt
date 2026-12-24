@@ -1,0 +1,2 @@
+# List directories inside documents/ to build in CI/CD
+resume

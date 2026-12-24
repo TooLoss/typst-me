@@ -1,0 +1,60 @@
+name: Build Typst Documents
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'documents/**'
+      - 'templates/**'
+      - 'build-targets.txt'
+      - '.github/workflows/build-typst.yml'
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Typst
+        uses: typst-community/setup-typst@v3
+        with:
+          typst-version: latest
+
+      - name: Install local templates
+        run: bash ./install.sh
+
+      - name: Compile selected documents
+        run: |
+          mkdir -p artifacts
+          while IFS= read -r target || [ -n "$target" ]; do
+            # Skip empty lines and comments
+            [[ -z "$target" || "$target" =~ ^[[:space:]]*# ]] && continue
+            # trim whitespace
+            target=$(echo "$target" | xargs)
+
+            dir="documents/$target"
+            if [ ! -d "$dir" ]; then
+              echo "::warning::Directory $dir does not exist, skipping."
+              continue
+            fi
+
+            echo "Building project: $target"
+            # Find all .typ files (adjust if you only want main.typ)
+            find "$dir" -maxdepth 2 -name "*.typ" | while read -r file; do
+              # Create a clean output name like: artifacts/resume-main.pdf
+              filename=$(basename "$file" .typ)
+              out="artifacts/${target}-${filename}.pdf"
+              echo "  -> Compiling $file to $out"
+              typst compile --root . "$file" "$out"
+            done
+          done < build-targets.txt
+
+      - name: Upload PDF Artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: typst-pdfs
+          path: artifacts/*.pdf
+          retention-days: 30
