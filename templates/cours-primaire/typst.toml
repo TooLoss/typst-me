@@ -1,0 +1,11 @@
+[package]
+name = "cours-primaire"
+version = "0.1.0"
+entrypoint = "lib.typ"
+authors = ["Bilèle EL HADDADI"]
+license = "MIT"
+description = "Template de cours particuliers pour primaire."
+
+[template]
+path = "template"
+entrypoint = "main.typ"
