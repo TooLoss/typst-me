@@ -11,17 +11,14 @@ on:
       - '.github/workflows/build-typst.yml'
   workflow_dispatch:
 
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
-    permissions:
-      contents: read
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -34,7 +31,7 @@ jobs:
       - name: Install local templates
         run: bash ./install.sh
 
-      - name: Compile selected documents
+      - name: Compile selected document
         run: |
           set -euo pipefail
           mkdir -p artifacts
@@ -53,11 +50,22 @@ jobs:
             done
           done < build-targets.txt
 
+          echo "Compiled files:"
+          ls -la artifacts/
+          test -n "$(ls -A artifacts/*.pdf 2>/dev/null)" || { echo "::error::No PDFs were generated in artifacts/"; exit 1; }
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: artifacts
 
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
