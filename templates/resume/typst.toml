@@ -1,0 +1,11 @@
+[package]
+name = "resume"
+version = "0.1.0"
+entrypoint = "lib.typ"
+authors = ["Bilèle EL HADDADI"]
+license = "MIT"
+description = "Template pour les CVs."
+
+[template]
+path = "template"
+entrypoint = "main.typ"
